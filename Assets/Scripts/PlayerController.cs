@@ -9,8 +9,8 @@ public class PlayerController : MonoBehaviour
     public float attack2Damage;
 
     public bool isAttacking;
- 
 
+    public Transform AttackVFXTransform;
     public Animator anim;
     public EnemyController enemy;
 
@@ -32,5 +32,9 @@ public class PlayerController : MonoBehaviour
     public void DamageEnemy(float damage)
     {
         enemy.Hurt(damage);
+    }
+    public void SpawnVFX(GameObject VFX)
+    {
+        Instantiate(VFX, AttackVFXTransform.position, Quaternion.identity);
     }
 }

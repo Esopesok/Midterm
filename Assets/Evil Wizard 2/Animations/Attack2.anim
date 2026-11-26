@@ -99,6 +99,13 @@ AnimationClip:
     floatParameter: 40
     intParameter: 0
     messageOptions: 0
+  - time: 0.41666666
+    functionName: SpawnVFX
+    data: 
+    objectReferenceParameter: {fileID: 725748389856807714, guid: 4bda94453d2ca7444a0fff05b2d425f5, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
   - time: 0.5833333
     functionName: ReturnToIdle
     data: 

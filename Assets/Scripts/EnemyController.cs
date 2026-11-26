@@ -15,6 +15,7 @@ public class EnemyController : MonoBehaviour
 
     public GameObject VictoryPanel;
     public GameObject ButtonPanel;
+    public Transform AttackVFXTransform;
     void Start()
     {
         health = maxHealth;
